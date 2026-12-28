@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f2cfcd">
+<title>Kotek czeka</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23bd5c66'%3E%3Cellipse cx='16' cy='22' rx='8' ry='6.500'/%3E%3Ccircle cx='6' cy='14' r='3.500'/%3E%3Ccircle cx='12.500' cy='8' r='3.500'/%3E%3Ccircle cx='19.500' cy='8' r='3.500'/%3E%3Ccircle cx='26' cy='14' r='3.500'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css?v=33f44abf">
+</head>
+<body>
+
+<main id="wejscie">
+  <form autocomplete="off">
+    <svg class="kot" viewBox="0 0 240 92" aria-hidden="true">
+      <path class="futro" d="M22 92 30 14Q32 4 41 11L84 42Q120 32 156 42L199 11Q208 4 210 14L218 92Z"/>
+      <path class="ucho" d="M39 58 43 27 68 45Q50 52 39 58ZM201 58 197 27 172 45Q190 52 201 58Z"/>
+      <path class="pregi" d="M120 40V58M104 43 107 57M136 43 133 57"/>
+      <g class="oczy"><ellipse cx="82" cy="78" rx="11" ry="9"/><ellipse cx="158" cy="78" rx="11" ry="9"/><circle cx="82" cy="78" r="5"/><circle cx="158" cy="78" r="5"/></g>
+    </svg>
+    <h1>Miau! Kto tam?</h1>
+    <label for="haslo">Wpisz hasło, a kotek Cię wpuści.</label>
+    <input id="haslo" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="blad">
+    <p id="blad" role="alert"></p>
+    <button type="submit">Wejdź do kotka</button>
+  </form>
+</main>
+
+<main id="pokoj" hidden>
+  <div id="okno">
+    <div id="scena" role="button" tabindex="0" aria-label="Pogłaskaj kotka">
+      <img id="kuba" alt="" draggable="false">
+      <img id="pimpi" alt="" draggable="false">
+      <canvas hidden></canvas>
+      <svg id="raczka" viewBox="0 0 32 32" aria-hidden="true"><path d="M11 17V7.5a2 2 0 0 1 4 0V14 5.5a2 2 0 0 1 4 0V14 7.5a2 2 0 0 1 4 0V18c0 6-3 10-8 10-4 0-6-2-8-5l-3-5c-1-2 1.5-3.5 3-2Z"/></svg>
+      <img id="cola" alt="" draggable="false">
+    </div>
+    <p id="wskazowka">Dotknij mnie: głowa, nosek, łapka, ogon</p>
+    <button id="dzwiek" type="button" aria-label="Wycisz dźwięk" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500Z"/><path class="fale" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="skres" d="m16 9.500 5 5m0-5-5 5"/></svg>
+    </button>
+  </div>
+  <section>
+    <h1 id="imie" tabindex="-1"></h1>
+    <nav aria-label="Co robimy z kotkiem">
+      <button id="b-glaszcz" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 17V7.5a2 2 0 0 1 4 0V14 5.5a2 2 0 0 1 4 0V14 7.5a2 2 0 0 1 4 0V18c0 6-3 10-8 10-4 0-6-2-8-5l-3-5c-1-2 1.5-3.5 3-2Z"/></svg><span>Pogłaskaj</span></button>
+      <button id="b-karmienie" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16h26l-3 10H6Z"/><path d="M8 16c0-5 4-7 8-7s8 2 8 7"/></svg><span>Nakarm</span></button>
+      <button id="b-pimpi" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 13C7 11 7 2 10 2s4 6 4 10M20 13c5-2 5-11 2-11s-4 6-4 10"/><circle cx="16" cy="20" r="9"/><path d="M12.500 19v.5m7-.5v.5M14.500 23q1.500 1.500 3 0"/></svg><span>Daj Pimpi Pampi</span></button>
+      <button id="b-gorszy" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27C-2 16 6 4 16 11 26 4 34 16 16 27Z"/></svg><span>Mam gorszy dzień</span></button>
+      <button id="b-list" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="m5 9 11 9L27 9"/></svg><span>Przeczytaj list</span></button>
+    </nav>
+  </section>
+</main>
+
+<dialog id="list" aria-labelledby="list-tytul">
+  <h2 id="list-tytul"></h2>
+  <div></div>
+  <p class="podpis"></p>
+  <button type="button">Wróć do kotka</button>
+</dialog>
+
+<script src="kotek.js?v=33f44abf"></script>
+<script src="script.js?v=33f44abf"></script>
+</body>
+</html>
